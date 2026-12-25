@@ -1,4 +1,4 @@
-# Contravolante
+# Rally Island
 
 Versión web del juego, ya compilada. Se juega en https://rafaskocho.github.io/contravolante-web/
 
