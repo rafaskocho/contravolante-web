@@ -1,6 +1,6 @@
 # Datos del trazado
 
-Trazado de la subida al Puig Major, derivado de OpenStreetMap (© colaboradores de OpenStreetMap), a través de Overture Maps. Se ofrece bajo la Open Database License (ODbL): https://opendatacommons.org/licenses/odbl/
+Trazados de Puig Major, Sant Salvador y Formentor, derivados de OpenStreetMap (© colaboradores de OpenStreetMap), a través de Overture Maps. Se ofrecen bajo la Open Database License (ODbL): https://opendatacommons.org/licenses/odbl/
 
-- `ma10.json`: eje real de la carretera Ma-10.
-- `puig_major.json`: trazado adaptado para el juego.
+- `ma10.json`, `ma4011.json` y `ma2210.json`: eje real de cada carretera.
+- `puig_major.json`, `sant_salvador.json` y `formentor.json`: trazados adaptados para el juego.
