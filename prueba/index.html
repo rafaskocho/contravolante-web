@@ -1,4 +1,5 @@
 <!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Rally Island</title>
+<!--app--><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icono192.png"><link rel="apple-touch-icon" href="icono180.png"><meta name="theme-color" content="#1d1f25"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rally Island prueba"><meta name="apple-mobile-web-app-status-bar-style" content="black"><!--/app-->
 <style>html,body{margin:0;height:100%;background:#1d1f25;color:#f7f5ee;font:17px/1.5 Archivo,Arial,sans-serif;overflow:hidden;touch-action:none;overscroll-behavior:none;-webkit-user-select:none;user-select:none}
 canvas{display:block;position:fixed;inset:0;width:100%;height:100%;outline:0;touch-action:none}#c{position:fixed;inset:0;background:#1d1f25 url(portada.jpg?v=0.6.2-77985820) 62% 55%/cover;transition:opacity .35s;container-type:size}#c:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,14,19,.55),transparent 72%),linear-gradient(0deg,rgba(13,14,19,.55),transparent 50%)}
 #logo{position:absolute;left:5%;top:9%;width:min(46cqw,105cqh)}#k{position:absolute;left:5%;bottom:9%;width:min(46cqw,460px)}#fila{display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-size:15px}#pc{font-weight:800;font-size:19px;color:#ffe04f;font-variant-numeric:tabular-nums}
@@ -32,4 +33,10 @@ window.fetch=async(u,o)=>{const n=String(u.url||u);
 const mal=e=>{const c=document.getElementById('c');c.style.display='block';c.style.opacity=1;est.textContent='No se ha podido arrancar: '+(e&&e.message||e)};
 if(!window.DecompressionStream)mal('hace falta un navegador más reciente');else try{const E=new Engine({args:[],canvasResizePolicy:2,executable:'motor',mainPack:'juego.pck?v=0.6.2-77985820',experimentalVK:false,focusCanvas:true,gdextensionLibs:[],serviceWorker:'',ensureCrossOriginIsolationHeaders:false,fileSizes:{'juego.pck':PCK,'motor.wasm':39514754}});
 E.startGame({}).then(()=>{window.__listo=1;pon(100);const c=document.getElementById('c');requestAnimationFrame(()=>requestAnimationFrame(()=>{c.style.opacity=0;c.style.pointerEvents='none';setTimeout(()=>c.style.display='none',380)}))},mal)}catch(e){mal(e)}
-}</script></body></html>
+}</script><!--app--><script>
+/* En Android, dentro del navegador, el primer toque pone la pantalla completa y la fija en horizontal. */
+if(/Android/.test(navigator.userAgent)&&document.documentElement.requestFullscreen){let ya=false;const horiz=()=>{try{screen.orientation.lock('landscape').catch(()=>{})}catch(e){}};
+addEventListener('touchend',()=>{if(ya||document.fullscreenElement||matchMedia('(display-mode:fullscreen)').matches)return;ya=true;document.documentElement.requestFullscreen({navigationUI:'hide'}).then(horiz).catch(()=>{ya=false})},{capture:true,passive:true});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)ya=false})}
+</script><!--/app-->
+</body></html>
