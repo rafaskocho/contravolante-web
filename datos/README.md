@@ -4,3 +4,4 @@ Trazados de Puig Major, Sant Salvador y Formentor, derivados de OpenStreetMap (Â
 
 - `ma10.json`, `ma4011.json` y `ma2210.json`: eje real de cada carretera.
 - `puig_major.json`, `sant_salvador.json` y `formentor.json`: trazados adaptados para el juego.
+- `0.7_*.json`: los diez trazados de la 0.7, con las curvas de la carretera real y sin adaptar.
