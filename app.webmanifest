@@ -17,6 +17,12 @@
  "categories": [
   "games"
  ],
+ "launch_handler": {
+  "client_mode": [
+   "focus-existing",
+   "auto"
+  ]
+ },
  "icons": [
   {
    "src": "icono192.png",
