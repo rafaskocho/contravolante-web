@@ -27,6 +27,7 @@ const COCHES={
  impresa:{orden:L4,col:[.42,.98,.50,1.10],esc:2.6,sil:2050,eq:[9,9,5,9,1,-3,-5,-6],adm:[240,.5],ras:.13,duro:1.25,red:7200,ral:850,meca:.05,pet:.9,ancho:.21,bri:2.3,des:.20,engr:[44,1.0],turbo:2,desc:2},
  yeep:{orden:L6,col:[.62,.66,.70,.70,.66,.62],esc:3.8,sil:1500,eq:[8,3,6,6,4,-1,-2,-2],adm:[180,.5],ras:.12,duro:1.0,red:5400,ral:700,meca:.07,pet:.12,ancho:.25,bri:2.2,engr:[36,1.2],desc:0},
  seis:{orden:L4,col:[.24,.28,.28,.24],esc:.9,sil:2300,eq:[-9,-4,-1,5,12,8,-2,-8],adm:[480,.7],ras:.17,duro:1.1,red:6600,ral:950,meca:.16,pet:.3,ancho:.24,bri:2.5,engr:[56,1.0],desc:0},
+ skyliner:{orden:L6,col:[.52,.63,.69,.685,.68,.58],esc:3.0,sil:3500,eq:[1,8.5,3,5,6.6,7.0,.4,0],adm:[330,.8],ras:.08,duro:1.05,red:8000,ral:930,meca:.050,pet:.8,ancho:.185,bri:2.2,des:.07,engr:[42,.6],turbo:2,desc:2},
  perrari:{orden:[0,.125,.25,.375,.5,.625,.75,.875],banco:[0,1,0,1,0,1,0,1],col:[.48,.50,.52,.50,.48,.50,.52,.50],esc:1.6,sil:4200,eq:[2,6,2,3,5,9,5,2],adm:[400,.9],ras:.09,duro:1.2,red:7800,ral:1000,meca:.08,pet:.7,ancho:.18,bri:3.0,engr:[41,.8],turbo:2,desc:2},
  formula:{orden:[0,.1,.2,.3,.4,.5,.6,.7,.8,.9],banco:[0,1,0,1,0,1,0,1,0,1],col:[.30,.31,.32,.33,.34,.34,.33,.32,.31,.30],esc:.7,sil:6500,eq:[-6,-2,2,6,8,8,5,3],adm:[620,1.3],ras:.06,duro:1.1,red:15500,ral:3000,meca:.05,pet:.6,ancho:.16,bri:3.4,engr:[52,1.6],desc:2}};
 const NT=1024,PULSO=new Float32Array(NT+1);
