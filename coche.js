@@ -19,7 +19,16 @@ const COCHES={
  pancer:{orden:L4,col:[.30,.52,.43,.54],esc:2.4,sil:1900,eq:[6,5,11,6,5,5,-1,-1],adm:[260,.45],ras:.155,duro:1.25,red:7300,ral:900,meca:.06,pet:.9,ancho:.195,bri:2.45,des:.115,engr:[45,.9],turbo:2,desc:2},
  eudi:{orden:L4,col:[.34,.36,.36,.34],esc:3.4,sil:1900,eq:[4,6,5,2,1,2,1,0],adm:[230,.55],ras:.07,duro:1.1,red:6900,ral:800,meca:.036,pet:.65,ancho:.22,bri:1.9,engr:[40,.2],turbo:1,desc:1},
  myssan:{orden:L6,col:[.467,.58,.64,.635,.63,.53],esc:3.4,sil:3820,eq:[0,8,2,5.3,7.1,7.8,.7,0],adm:[360,.7],ras:.07,duro:1.0,red:8000,ral:950,meca:.054,pet:.6,ancho:.175,bri:2.4,des:.07,engr:[42,.6],turbo:2,desc:2},
- corsche:{orden:L6,banco:[0,1,0,1,0,1],col:[.595,.73,.74,.636,.735,.65],esc:1.35,sil:3830,eq:[-2.8,6.3,-.7,5.1,5.3,7.4,1.7,4.9],adm:[460,1.2],ras:.059,duro:.77,red:8800,ral:900,meca:.12,pet:.5,ancho:.167,bri:3.48,des:.098,gb:.86,engr:[39,.7],desc:2}};
+ corsche:{orden:L6,banco:[0,1,0,1,0,1],col:[.595,.73,.74,.636,.735,.65],esc:1.35,sil:3830,eq:[-2.8,6.3,-.7,5.1,5.3,7.4,1.7,4.9],adm:[460,1.2],ras:.059,duro:.77,red:8800,ral:900,meca:.12,pet:.5,ancho:.167,bri:3.48,des:.098,gb:.86,engr:[39,.7],desc:2},
+ /* especiales, por parentesco con los ya medidos: diesel de reparto, dos turbos de rally, cinco cilindros, boxer de colectores desiguales, seis en linea, motorcito trasero, V8 plano y V10 */
+ caddie:{orden:L4,col:[.40,.44,.44,.40],esc:3.9,sil:1150,eq:[8,7,2,1,3,5,5,-2],adm:[170,.35],ras:.26,duro:1.3,red:4900,ral:800,meca:.20,pet:.04,ancho:.15,bri:2.6,des:.12,engr:[46,.5],turbo:1,desc:1},
+ telta:{orden:L4,col:[.40,.46,.48,.42],esc:2.3,sil:2300,eq:[1,3,7,9,6,3,1,0],adm:[280,.6],ras:.14,duro:1.3,red:7000,ral:950,meca:.08,pet:.95,ancho:.20,bri:2.5,engr:[46,1.3],turbo:2,desc:0},
+ cuatro:{orden:[0,.2,.4,.6,.8],col:[.46,.60,.52,.66,.50],esc:1.9,sil:3200,eq:[3,5,9,9,2,9,1,0],adm:[330,.8],ras:.12,duro:1.35,red:8000,ral:1000,meca:.07,pet:1.0,ancho:.185,bri:2.8,des:.12,engr:[45,1.4],turbo:2,desc:0},
+ impresa:{orden:L4,col:[.42,.98,.50,1.10],esc:2.6,sil:2050,eq:[9,9,5,9,1,-3,-5,-6],adm:[240,.5],ras:.13,duro:1.25,red:7200,ral:850,meca:.05,pet:.9,ancho:.21,bri:2.3,des:.20,engr:[44,1.0],turbo:2,desc:2},
+ yeep:{orden:L6,col:[.62,.66,.70,.70,.66,.62],esc:3.8,sil:1500,eq:[8,3,6,6,4,-1,-2,-2],adm:[180,.5],ras:.12,duro:1.0,red:5400,ral:700,meca:.07,pet:.12,ancho:.25,bri:2.2,engr:[36,1.2],desc:0},
+ seis:{orden:L4,col:[.24,.28,.28,.24],esc:.9,sil:2300,eq:[-9,-4,-1,5,12,8,-2,-8],adm:[480,.7],ras:.17,duro:1.1,red:6600,ral:950,meca:.16,pet:.3,ancho:.24,bri:2.5,engr:[56,1.0],desc:0},
+ perrari:{orden:[0,.125,.25,.375,.5,.625,.75,.875],banco:[0,1,0,1,0,1,0,1],col:[.48,.50,.52,.50,.48,.50,.52,.50],esc:1.6,sil:4200,eq:[2,6,2,3,5,9,5,2],adm:[400,.9],ras:.09,duro:1.2,red:7800,ral:1000,meca:.08,pet:.7,ancho:.18,bri:3.0,engr:[41,.8],turbo:2,desc:2},
+ formula:{orden:[0,.1,.2,.3,.4,.5,.6,.7,.8,.9],banco:[0,1,0,1,0,1,0,1,0,1],col:[.30,.31,.32,.33,.34,.34,.33,.32,.31,.30],esc:.7,sil:6500,eq:[-6,-2,2,6,8,8,5,3],adm:[620,1.3],ras:.06,duro:1.1,red:15500,ral:3000,meca:.05,pet:.6,ancho:.16,bri:3.4,engr:[52,1.6],desc:2}};
 const NT=1024,PULSO=new Float32Array(NT+1);
 for(let i=0;i<=NT;i++){const x=i/NT;PULSO[i]=(x/.075)*Math.exp(1-x/.075)+.42*Math.sin(Math.PI*x)**2*(1-x)-.10*Math.sin(Math.PI*Math.min(1,x*1.15))} /* golpe al abrir la valvula y empuje del piston */
 const ND=4096,MD=ND-1,NE=16384,ME=NE-1,TAU=6.2832,CB=32;
