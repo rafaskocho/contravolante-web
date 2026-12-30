@@ -14,6 +14,8 @@ const COCHES={
  latas:{orden:L4,col:[.30,.42,.47,.33],esc:2.1,sil:1840,eq:[0,3,3,7,3,3,-5,-3],adm:[430,.35],ras:.20,duro:.7,red:5600,ral:780,meca:.18,pet:.10,ancho:.27,bri:2.4,engr:[52,1.1],desc:0},
  bavaro:{orden:L4,col:[.86,.90,.88,.84],esc:3.2,sil:3450,eq:[0,2,3,6,4,4,2,0],adm:[520,1.1],ras:.08,duro:1.2,red:7600,ral:900,meca:.096,pet:.45,ancho:.17,bri:2.8,engr:[44,.6],desc:2},
  plio:{orden:L4,col:[.52,.60,.66,.50],esc:2.5,sil:3300,eq:[0,4,6,2,3,6,4,2],adm:[420,1.1],ras:.11,duro:1.0,red:7300,ral:850,meca:.084,pet:.35,ancho:.19,bri:2.6,engr:[43,.4],desc:1},
+ zarifa:{orden:L4,col:[.44,.50,.52,.46],esc:3.7,sil:1700,eq:[2,4,9,1,3,8,4,2],adm:[210,.6],ras:.12,duro:1.15,red:6400,ral:820,meca:.05,pet:.45,ancho:.225,bri:2.05,engr:[40,.5],turbo:2,desc:2},
+ polo:{orden:L4,col:[.36,.41,.40,.37],esc:2.7,sil:2250,eq:[8,8,2,5,9,5,2,0],adm:[260,.6],ras:.09,duro:1.2,red:7000,ral:820,meca:.045,pet:.8,ancho:.205,bri:2.2,engr:[42,.5],turbo:2,desc:1},
  penault:{orden:L4,col:[.38,.30,.33,.44],esc:1.5,sil:2050,eq:[-1,2,4,8,7,2,0,-1],adm:[340,.6],ras:.18,duro:1.4,red:6800,ral:950,meca:.108,pet:.8,ancho:.21,bri:2.6,engr:[47,1.2],turbo:1,desc:0},
  brute:{orden:[0,.125,.25,.375,.5,.625,.75,.875],banco:[0,1,1,0,1,0,0,1],col:[.55,.72,.60,.84,.78,.58,.86,.66],esc:3.6,sil:2530,eq:[6,5,4,2,2,0,0,0],adm:[190,.7],ras:.13,duro:1.5,red:5700,ral:700,meca:.042,pet:.4,ancho:.24,bri:2.8,engr:[34,.3],desc:2},
  pancer:{orden:L4,col:[.30,.52,.43,.54],esc:2.4,sil:1900,eq:[6,5,11,6,5,5,-1,-1],adm:[260,.45],ras:.155,duro:1.25,red:7300,ral:900,meca:.06,pet:.9,ancho:.195,bri:2.45,des:.115,engr:[45,.9],turbo:2,desc:2},
