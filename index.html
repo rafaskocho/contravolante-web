@@ -2,12 +2,12 @@
 <meta property="og:title" content="Rally Island"><meta property="og:description" content="Derrapa y corre contra el reloj por las carreteras de Mallorca."><meta property="og:type" content="website"><meta property="og:url" content="https://rafaskocho.github.io/contravolante-web/"><meta property="og:image" content="https://rafaskocho.github.io/contravolante-web/portada.jpg">
 <!--app--><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icono192.png"><link rel="apple-touch-icon" href="icono180.png"><meta name="theme-color" content="#1d1f25"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Rally Island"><meta name="apple-mobile-web-app-status-bar-style" content="black"><!--/app-->
 <style>html,body{margin:0;height:100%;background:#1d1f25;color:#f7f5ee;font:17px/1.5 Archivo,Arial,sans-serif;overflow:hidden;touch-action:none;overscroll-behavior:none;-webkit-user-select:none;user-select:none}
-canvas{display:block;position:fixed;inset:0;width:100%;height:100%;outline:0;touch-action:none}#c{position:fixed;inset:0;background:#1d1f25 url(portada.jpg?v=0.33.1-60588660) 88% 55%/cover;transition:opacity .35s;container-type:size}#c:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,14,19,.55),transparent 72%),linear-gradient(0deg,rgba(13,14,19,.55),transparent 50%)}
+canvas{display:block;position:fixed;inset:0;width:100%;height:100%;outline:0;touch-action:none}#c{position:fixed;inset:0;background:#1d1f25 url(portada.jpg?v=0.34.0-60611220) 88% 55%/cover;transition:opacity .35s;container-type:size}#c:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,14,19,.55),transparent 72%),linear-gradient(0deg,rgba(13,14,19,.55),transparent 50%)}
 #logo{position:absolute;left:5%;top:9%;width:min(46cqw,105cqh)}#k{position:absolute;left:5%;bottom:9%;width:min(46cqw,460px)}#fila{display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-size:15px}#pc{font-weight:800;font-size:19px;color:#ffd83d;font-variant-numeric:tabular-nums}
-#b{position:relative;height:16px;margin:5px 0 12px;overflow:hidden}#b:before,#b i{content:"";position:absolute;inset:0;background:#fff;opacity:.22;-webkit-mask:url(huella.png?v=0.33.1-60588660) 0 0/100% 100%;mask:url(huella.png?v=0.33.1-60588660) 0 0/100% 100%}#b i{background:#ffd83d;opacity:1;clip-path:inset(0 100% 0 0);transition:clip-path .3s linear}#t{font-size:13px}@media(pointer:coarse){#t{display:none}}
+#b{position:relative;height:16px;margin:5px 0 12px;overflow:hidden}#b:before,#b i{content:"";position:absolute;inset:0;background:#fff;opacity:.22;-webkit-mask:url(huella.png?v=0.34.0-60611220) 0 0/100% 100%;mask:url(huella.png?v=0.34.0-60611220) 0 0/100% 100%}#b i{background:#ffd83d;opacity:1;clip-path:inset(0 100% 0 0);transition:clip-path .3s linear}#t{font-size:13px}@media(pointer:coarse){#t{display:none}}
 p{margin:0;color:#e4e4e0}
 canvas{inset:auto;left:0;top:0}body.girado canvas{transform-origin:0 0;transform:translateX(100vw) rotate(90deg)}body.girado #c{inset:auto;left:0;top:0;width:100vh;height:100vw;width:100dvh;height:100dvw;transform-origin:0 0;transform:translateX(100vw) rotate(90deg)}#foto{position:fixed;inset:0;z-index:5;background:rgba(13,14,19,.96);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;touch-action:auto}body.girado #foto{inset:auto;left:0;top:0;width:100vh;height:100vw;width:100dvh;height:100dvw;transform-origin:0 0;transform:translateX(100vw) rotate(90deg)}#foto img{max-width:88%;max-height:72%;border-radius:12px;-webkit-touch-callout:default}#foto div{display:flex;gap:12px}#foto button{font:800 17px Archivo,Arial,sans-serif;min-height:46px;padding:0 24px;border:0;border-radius:12px;background:#3b3f4a;color:#f7f5ee}#foto button.si{background:#ffd83d;color:#1d1f25}#foto.reto b{font:800 30px Archivo,Arial,sans-serif;color:#ffd83d}#foto.reto p{max-width:min(560px,86%);text-align:center;font-size:18px}#foto.reto .cod{font-weight:800;font-size:38px;letter-spacing:.12em;color:#f7f5ee;-webkit-user-select:text;user-select:text}#foto.reto .nota{font-size:15px;color:#b9bcc6}</style></head><body>
-<canvas id="canvas" tabindex="0">Tu navegador no admite este juego.</canvas><div id="c"><img id="logo" src="logo.png?v=0.33.1-60588660" alt="Rally Island"><div id="k"><div id="fila"><p id="e">Descargando el juego</p><span id="pc">0 %</span></div><div id="b"><i></i></div><p id="t">En teclado: flechas para girar, acelerar y frenar, espacio para el freno de mano y R para reiniciar.</p></div></div>
+<canvas id="canvas" tabindex="0">Tu navegador no admite este juego.</canvas><div id="c"><img id="logo" src="logo.png?v=0.34.0-60611220" alt="Rally Island"><div id="k"><div id="fila"><p id="e">Descargando el juego</p><span id="pc">0 %</span></div><div id="b"><i></i></div><p id="t">En teclado: flechas para girar, acelerar y frenar, espacio para el freno de mano y R para reiniciar.</p></div></div>
 <script>{
 /* Con el movil en vertical (o si la app no gira), el juego se dibuja tumbado y se traducen los toques. */
 const cv=document.getElementById('canvas'),dW=Object.getOwnPropertyDescriptor(window,'innerWidth'),dH=Object.getOwnPropertyDescriptor(window,'innerHeight'),rw=()=>dW.get.call(window),rh=()=>dH.get.call(window),tactil=matchMedia('(pointer:coarse)');let g=false;
@@ -26,18 +26,18 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden){try{window
 <script>
 /* Sonido del motor (coche.js): va en el hilo de audio, asi que no le quita fluidez al juego. */
 window.__coche=(()=>{let n=null,e=0,m=null;const va=x=>{n=x;n.connect(window.__ac.destination);m&&manda(m)};let manda=x=>n.port.postMessage(x);
-const viejo=async()=>{await new Promise((f,g)=>{const s=document.createElement('script');s.src='coche.js?v=0.33.1-60588660';s.onload=f;s.onerror=g;document.head.append(s)});const a=window.__ac,M=new MotorCoche(a.sampleRate),p=a.createScriptProcessor(1024,0,2);p.onaudioprocess=q=>M.crea(q.outputBuffer.getChannelData(0),q.outputBuffer.getChannelData(1));manda=x=>M.pon(x);va(p)};
-const ini=()=>{const a=window.__ac;if(!a||e)return;e=1;(a.audioWorklet?a.audioWorklet.addModule('coche.js?v=0.33.1-60588660').then(()=>va(new AudioWorkletNode(a,'coche',{numberOfInputs:0,outputChannelCount:[2]}))):Promise.reject()).catch(()=>viejo()).catch(x=>{e=0;console.warn('motor',x)})};
+const viejo=async()=>{await new Promise((f,g)=>{const s=document.createElement('script');s.src='coche.js?v=0.34.0-60611220';s.onload=f;s.onerror=g;document.head.append(s)});const a=window.__ac,M=new MotorCoche(a.sampleRate),p=a.createScriptProcessor(1024,0,2);p.onaudioprocess=q=>M.crea(q.outputBuffer.getChannelData(0),q.outputBuffer.getChannelData(1));manda=x=>M.pon(x);va(p)};
+const ini=()=>{const a=window.__ac;if(!a||e)return;e=1;(a.audioWorklet?a.audioWorklet.addModule('coche.js?v=0.34.0-60611220').then(()=>va(new AudioWorkletNode(a,'coche',{numberOfInputs:0,outputChannelCount:[2]}))):Promise.reject()).catch(()=>viejo()).catch(x=>{e=0;console.warn('motor',x)})};
 return{monta(j){m=JSON.parse(j);ini();if(n)manda(m)},pon(r,g,v,w,e,a,b){window.__rel=r;if(n)manda({rel:r,gas:g,vol:v*(window.__banda?__banda.motor():1),vel:w,eco:e,mi:a,md:b})},toca(f,k){if(n)manda(k?{arr:1}:{pum:f})}}})();
 
 /* El motor del rival (scripts/rival.gd): se calcula un segundo y pico una sola vez, mientras carga, y luego suena en bucle mas agudo o mas grave segun sus vueltas. En carrera no cuesta nada. */
-window.__rival=(()=>{const REL=.6;let s=null,g,f,p,v=0,q=0;const para=()=>{if(s){try{s.stop()}catch(e){}s.disconnect();g.disconnect();f.disconnect();p&&p.disconnect();s=null}};
-const lib=()=>window.MotorCoche?Promise.resolve():new Promise((si,no)=>{const x=document.createElement('script');x.src='coche.js?v=0.33.1-60588660';x.onload=si;x.onerror=no;document.head.append(x)});
+{const otro=()=>{const REL=.6;let s=null,g,f,p,v=0,q=0;const para=()=>{if(s){try{s.stop()}catch(e){}s.disconnect();g.disconnect();f.disconnect();p&&p.disconnect();s=null}};
+const lib=()=>window.MotorCoche?Promise.resolve():new Promise((si,no)=>{const x=document.createElement('script');x.src='coche.js?v=0.34.0-60611220';x.onload=si;x.onerror=no;document.head.append(x)});
 return{monta(j){const yo=++v,a=window.__ac;para();if(!a)return;const m=JSON.parse(j);lib().then(()=>{if(yo!==v)return;const sr=a.sampleRate,M=new MotorCoche(sr),z=128,ciclo=120/(REL*FichasMotor[m.id].red),n=Math.round(Math.round(1.1/ciclo)*ciclo*sr),x=Math.round(.05*sr),t=Math.ceil((n+x)/z)*z,d=new Float32Array(t),o=new Float32Array(z);M.pon(m);
 for(let i=-sr*.45|0;i<t;i+=z){M.pon({rel:REL,gas:.85,vol:1,vel:0,eco:0,mi:30,md:30});M.crea(o);if(i>=0)d.set(i+z>t?o.subarray(0,t-i):o,i)}
 for(let i=0;i<x;i++){const k=i/x;d[i]=d[i]*Math.sqrt(k)+d[n+i]*Math.sqrt(1-k)}const b=a.createBuffer(1,n,sr);b.copyToChannel(d.subarray(0,n),0);
 s=a.createBufferSource();s.buffer=b;s.loop=true;f=a.createBiquadFilter();f.type='lowpass';f.frequency.value=2500;g=a.createGain();g.gain.value=0;p=a.createStereoPanner?a.createStereoPanner():null;s.connect(f);f.connect(g);p?(g.connect(p),p.connect(a.destination)):g.connect(a.destination);s.start()}).catch(e=>console.warn('rival',e))},
-pon(r,c,w,_v,l){if(!r&&!w){v++;para();return}if(!s)return;const t=window.__ac.currentTime;s.playbackRate.setTargetAtTime(Math.max(.2,r/REL),t,.05);g.gain.setTargetAtTime(w*(.5+.5*c)*(window.__banda?__banda.motor():1),t,.06);f.frequency.setTargetAtTime(900+5200*c,t,.08);p&&p.pan.setTargetAtTime(l,t,.08)},toca(){},va(){return s?[s.playbackRate.value,g.gain.value,s.buffer.duration]:null}}})();
+pon(r,c,w,_v,l){if(!r&&!w){v++;para();return}if(!s)return;const t=window.__ac.currentTime;s.playbackRate.setTargetAtTime(Math.max(.2,r/REL),t,.05);g.gain.setTargetAtTime(w*(.5+.5*c)*(window.__banda?__banda.motor():1),t,.06);f.frequency.setTargetAtTime(900+5200*c,t,.08);p&&p.pan.setTargetAtTime(l,t,.08)},toca(){},va(){return s?[s.playbackRate.value,g.gain.value,s.buffer.duration]:null}}};window.__rival=otro();for(const k of[1,2,3])window['__rival'+k]=otro()}
 </script>
 <script>
 /* Peticiones al servidor del ranking (scripts/red.gd). Devuelve el texto, o vacio si no hay conexion. */
@@ -59,51 +59,92 @@ for(const n of['touchstart','touchmove','touchend','mousedown','mouseup','mousem
 addEventListener('hashchange',()=>{if(/^#[rj]=/.test(location.hash)&&window.__retado)window.__retado()});
 </script>
 <script>
-/* Carrera en directo contra un amigo (scripts/directo.gd). Los dos moviles se juntan en un canal de Supabase que lleva el codigo de la sala. En cuanto pueden se hablan directamente (WebRTC), que es lo mas rapido; si esa via no va, los mensajes siguen por el canal, mas espaciados.
-   Aqui no se sabe nada del juego: solo se pasan textos y se lleva un reloj comun, el del que ha abierto la sala. */
-window.__directo=(()=>{let U,K,T,host,yo,el='',on=false,ws=null,junto=false,ref=1,lat0=0,hb=0,reint=0,pc=null,dc=null,gen=0,ices=[],tRtc=-1e9,cola=[],viDC=-1e9,viEl=-1e9,ultWS=0,ultH=-1e9,ultP=-1e9,mu=[],ofs=0,visto=new Set(),sec=0,lleno=0,tm=0,oculto=0;
-const ya=()=>performance.now(),vivo=()=>!!dc&&dc.readyState==='open'&&ya()-viDC<2500;
+/* Sala en directo de hasta cinco moviles (scripts/directo.gd). Aqui solo van los mensajes, quien esta y el reloj comun; lo que significan esta en el juego.
+   Cada pareja habla de movil a movil (WebRTC), asi que si uno va mal no estropea a los demas. Si dos no consiguen verse, les pasa los mensajes otro de la sala que vea a los dos.
+   Solo si tampoco hay nadie asi se usa el servidor, que ademas es quien los junta: con pocos mensajes, porque los cuenta por cada uno que los recibe.
+   Manda quien abre la sala (cap). Si se va, manda el siguiente de la lista, con un numero mas alto (ep): si el primero vuelve, ve que ya hay otro y entra como uno mas. */
+window.__directo=(()=>{
+const MAX=5,LIM=55,ya=()=>performance.now(); /* LIM: mensajes por segundo que puede gastar la sala entera en el servidor */
+let base=0,U,K,T,yo='',on=false,ws=null,junto=false,ref=1,lat0=0,hb=0,reint=0,tm=0,oculto=0;
+let cap='',ep=0,sala=[],dentro=false,lleno=0,vieja=0,ultH=-1e9,ultWS=-1e9,ofs=0,sec=0,cola=[],veo='';const G=new Map();
+const soy=()=>cap===yo,hora=()=>ya()+ofs;
+const abierto=p=>!!p&&!!p.dc&&p.dc.readyState==='open',vivo=p=>abierto(p)&&ya()-p.viDC<2500;
 const porWS=e=>{if(ws&&junto&&ws.readyState===1)ws.send(JSON.stringify({topic:T,event:'broadcast',payload:{type:'broadcast',event:'j',payload:e},ref:String(++ref),join_ref:'1'}))};
-const porDC=x=>{if(dc&&dc.readyState==='open'&&dc.bufferedAmount<9000)try{dc.send(x);return true}catch(e){}return false};
-const fuera=()=>{if(pc){const p=pc;pc=dc=null;p.close()}ices=[]};
+let tapa='';const porDC=(p,x)=>{if(tapa===p.id||tapa==='*')return false;if(abierto(p)&&p.dc.bufferedAmount<9000)try{p.dc.send(x);return true}catch(e){}return false};
+const puente=p=>{let r=null;for(const q of G.values())if(q!==p&&vivo(q)&&q.ve.has(p.id)&&(!r||q.lat<r.lat))r=q;return r};
+const va=(p,x)=>{if(vivo(p))return porDC(p,x);const r=puente(p);return !!r&&porDC(r,'z'+p.id+x)};
+const enlaces=()=>[...G.values()].filter(vivo).map(p=>p.id);
+const corta=p=>{const c=p.pc;p.pc=p.dc=null;p.ices=[];c&&c.close()};
+/* la conexion se rehace si se ha roto, no si el otro movil esta callado porque prepara la carrera */
+const rota=p=>!vivo(p)&&!(p.pc&&p.pc.connectionState==='connected'&&ya()-p.viDC<20000);
+/* con la pantalla apagada hay moviles que paran este reloj: se le suma lo que ha dormido */
+const despierta=()=>{const d=Date.now()-ya()-base;if(Math.abs(d)>700){base+=d;ofs+=d;for(const p of G.values())p.mu=[]}};
+const entra=id=>{if(G.has(id))return;G.set(id,{id,pc:null,dc:null,gen:0,ices:[],tRtc:-1e9,veces:0,viDC:-1e9,viEl:ya(),ultP:-1e9,mu:[],visto:new Set(),ve:new Set(),lat:80});cola.push(id+'e')};
+const sale=id=>{const p=G.get(id);if(!p)return;G.delete(id);corta(p);cola.push(id+'x')};
+const pon=m=>{sala=m.slice();for(const i of m)if(i!==yo)entra(i);for(const i of [...G.keys()])if(!m.includes(i))sale(i)};
+/* el reloj sigue siendo el mismo aunque cambie quien manda: el que toma el relevo se queda con el que llevaba */
+const mide=()=>{const p=G.get(cap);if(!p||soy())return;let b=null;for(const m of p.mu)if(!b||m[0]<b[0])b=m;if(b&&(p.mu.length>2||ofs===0))ofs=b[1]};
+const hereda=()=>{if(!dentro){cap='';return}mide();sala=sala.filter(i=>i!==cap);cap=sala[0];if(soy())ep++;else{const p=G.get(cap);if(p)p.mu=[]}ultH=-1e9};
+const quita=id=>{sale(id);if(id===cap)hereda();else if(soy()){sala=sala.filter(i=>i!==id);ultH=-1e9}};
+const hola=e=>{const t=ya();
+ if(!(e.v>=2)){vieja=1;return}
+ if(e.o){const gana=e.ep>ep||e.ep===ep&&ep>1&&e.d<cap; /* dos que toman el relevo a la vez: se queda uno */
+  if(e.d!==cap&&cap&&!gana)return;
+  if(!Array.isArray(e.m)||e.m.length>MAX||e.m.some(i=>typeof i!=='string'||i.length!==8))return;
+  if(e.d!==cap){mide();cap=e.d;const p=G.get(cap);if(p)p.mu=[]}ep=e.ep;
+  if(e.m.includes(yo)){dentro=true;lleno=0;pon(e.m)}else if(!lleno&&t-ultH>300)ultH=-1e9;
+ }else if(soy()&&!sala.includes(e.d)){if(sala.length<MAX){sala.push(e.d);entra(e.d);ultH=-1e9}else porWS({d:yo,a:e.d,k:'l'})}
+ const p=G.get(e.d);if(p){p.viEl=t;p.ve=new Set(Array.isArray(e.w)?e.w:[])}};
+const recibe=(e,dir)=>{if(!on||!e||typeof e!=='object'||typeof e.d!=='string'||e.d.length!==8||e.d===yo||e.a&&e.a!==yo)return;const t=ya();
+ if(e.k==='h')return hola(e);
+ if(e.k==='l'){if(!dentro&&!soy())lleno=1;return}
+ const p=G.get(e.d);if(!p)return;p.viEl=t;if(dir)p.viDC=t;if(Array.isArray(e.w))p.ve=new Set(e.w);
+ if(e.k==='p'){const q=JSON.stringify({d:yo,a:p.id,k:'q',t:e.t,u:hora(),w:enlaces()});if(!(dir?porDC(p,q):va(p,q)))porWS(JSON.parse(q))}
+ else if(e.k==='q'){const r=t-e.t;if(r>=0&&r<4000){const o=e.u+r/2-t,mu=p.mu;if(mu.some(m=>Math.abs(m[1]-o)>(m[0]+r)/2+6))mu.length=0; /* uno de los dos relojes ha estado parado */mu.push([r,o,t]);if(mu.length>14){let p=0;for(let i=1;i<mu.length-1;i++)if(t-mu[p][2]<180000&&(mu[i][0]>mu[p][0]||t-mu[i][2]>180000))p=i;mu.splice(p,1)} /* se quedan las mejores medidas: mientras un movil carga, las suyas salen malas */
+  p.lat=Math.min(...mu.map(m=>m[0]))/2;if(p.id===cap)mide()}}
+ else if(e.k==='r')senal(p,e);
+ else if(e.k==='x')quita(p.id);
+ else if(e.k==='m'&&typeof e.t==='string'&&e.t.length<4000){if(e.n){if(p.visto.has(e.n))return;p.visto.add(e.n);if(p.visto.size>400)p.visto=new Set([...p.visto].slice(200))}mete(p,e.t)}};
+const mete=(p,x)=>{cola.push(p.id+x.replace(/\n/g,' '));if(cola.length>400)cola.splice(0,200)};
+/* por el canal directo: s, donde esta su coche; z, para que se lo pase a otro; y, lo que me pasan de otro; y el resto, como por el servidor */
+const llega=(p,x)=>{if(tapa===p.id||tapa==='*')return;const t=ya();p.viDC=p.viEl=t;if(x[0]==='z'){const q=G.get(x.slice(1,9));if(vivo(q))porDC(q,'y'+p.id+x.slice(9));return}
+ let dir=1;if(x[0]==='y'){p=G.get(x.slice(1,9));if(!p)return;p.viEl=t;x=x.slice(9);dir=0}
+ if(x[0]==='s'){if(x.length<400)mete(p,x);return}let e;try{e=JSON.parse(x)}catch(_){return}if(e&&e.d===p.id)recibe(e,dir)};
 const une=()=>{if(!on||ws)return;junto=false;const w=ws=new WebSocket(U.replace(/^http/,'ws')+'/realtime/v1/websocket?apikey='+encodeURIComponent(K)+'&vsn=1.0.0');
  w.onopen=()=>{hb=0;w.send(JSON.stringify({topic:T,event:'phx_join',payload:{config:{broadcast:{ack:false,self:false},presence:{key:''},private:false}},ref:'1',join_ref:'1'}))};
  w.onmessage=m=>{if(w!==ws)return;let d;try{d=JSON.parse(m.data)}catch(e){return}hb=0;if(d.event==='phx_reply'&&d.ref==='1'&&d.topic===T){junto=d.payload.status==='ok';if(junto){reint=0;ultH=-1e9;late()}else w.close()}else if(d.event==='broadcast')recibe(d.payload&&d.payload.payload,0);else if((d.event==='phx_close'||d.event==='phx_error')&&d.topic===T)w.close()};
  w.onclose=()=>{if(w!==ws)return;ws=null;junto=false;if(on)setTimeout(une,Math.min(400*2**reint++,6000))}};
-const olvida=()=>{el='';mu=[];visto.clear();fuera()};
-const recibe=(e,dir)=>{if(!on||!e||typeof e!=='object'||e.d===yo||e.a&&e.a!==yo)return;const t=ya();
- if(e.k==='h'){if(!!e.o===host)return; /* otro que tambien cree que la sala es suya, u otro invitado */
-  if(el&&el!==e.d){if(t-viEl<9000){if(host)porWS({d:yo,a:e.d,k:'l'});return}olvida()}if(!el){el=e.d;lleno=0;ultH=-1e9;cola.push('e')}}
- if(e.k==='l'){if(!el||el===e.d){el='';lleno=1}return}if(e.d!==el)return;viEl=t;if(dir)viDC=t;
- if(e.k==='h'){if(host&&!vivo()&&t-tRtc>7000)ofrece()}
- else if(e.k==='p')(dir?x=>porDC(JSON.stringify(x)):porWS)({d:yo,a:el,k:'q',t:e.t,u:t});
- else if(e.k==='q'){const r=t-e.t;if(r>=0&&r<4000){const o=e.u+r/2-t;if(mu.some(m=>Math.abs(m[1]-o)>(m[0]+r)/2+6))mu=[]; /* uno de los dos relojes ha estado parado */mu.push([r,e.u+r/2-t,t]);if(mu.length>14){let p=0;for(let i=1;i<mu.length-1;i++)if(t-mu[p][2]<180000&&(mu[i][0]>mu[p][0]||t-mu[i][2]>180000))p=i;mu.splice(p,1)} /* se quedan las mejores medidas: mientras un movil carga, las suyas salen malas */}}
- else if(e.k==='r')senal(e);
- else if(e.k==='x'){olvida();cola.push('x')}
- else if(e.k==='m'&&typeof e.t==='string'&&e.t.length<4000){if(e.n){if(visto.has(e.n))return;visto.add(e.n);if(visto.size>400)visto.clear()}cola.push(e.t.replace(/\n/g,' '));if(cola.length>200)cola.splice(0,100)}};
-const nueva=g=>{fuera();gen=g;const p=pc=new RTCPeerConnection({iceServers:[{urls:['stun:stun.l.google.com:19302','stun:stun.cloudflare.com:3478']}]});const c=dc=p.createDataChannel('j',{ordered:false,maxRetransmits:0,negotiated:true,id:1});
- c.onopen=()=>{if(c===dc)viDC=ya()};c.onmessage=m=>{if(c!==dc||typeof m.data!=='string')return;const x=m.data;if(x[0]==='s'){viDC=viEl=ya();if(x.length<400)cola.push(x)}else{let e;try{e=JSON.parse(x)}catch(_){return}recibe(e,1)}};
- p.onicecandidate=e=>{if(p===pc&&e.candidate)porWS({d:yo,a:el,k:'r',g,i:e.candidate.toJSON()})};return p};
-const ofrece=async()=>{if(window.__sinrtc||!window.RTCPeerConnection)return;tRtc=ya();try{const g=Date.now(),p=nueva(g);await p.setLocalDescription(await p.createOffer());if(p===pc)porWS({d:yo,a:el,k:'r',g,s:{type:'offer',sdp:p.localDescription.sdp}})}catch(e){console.warn('directo',e)}};
-const pica=async()=>{const p=pc;if(!p||!p.remoteDescription)return;for(const i of ices.splice(0))try{await p.addIceCandidate(i)}catch(e){}};
-const senal=async e=>{if(window.__sinrtc||!window.RTCPeerConnection)return;try{if(e.s&&e.s.type==='offer'&&!host){const an=ices.filter(i=>i.g===e.g),p=nueva(e.g);ices=an.map(i=>i.i);await p.setRemoteDescription(e.s);await p.setLocalDescription(await p.createAnswer());if(p===pc)porWS({d:yo,a:el,k:'r',g:e.g,s:{type:'answer',sdp:p.localDescription.sdp}});pica()}
- else if(e.s&&e.s.type==='answer'&&host&&pc&&e.g===gen){await pc.setRemoteDescription(e.s);pica()}
- else if(e.i){if(pc&&e.g===gen){ices.push(e.i);pica()}else if(!host)ices.push({g:e.g,i:e.i})}}catch(x){console.warn('directo',x)}};
-const late=()=>{if(!on)return;const t=ya();if(ws&&ws.readyState===1&&t-lat0>15000){lat0=t;if(hb++>1){ws.close();return}ws.send(JSON.stringify({topic:'phoenix',event:'heartbeat',payload:{},ref:String(++ref)}))}
- if(junto&&t-ultH>(el?vivo()?6000:2500:1300)){ultH=t;const e={d:yo,k:'h',o:host};if(el)e.a=el;porWS(e)}
- if(el&&t-ultP>(mu.length<8?220:vivo()?700:2000)){ultP=t;const p={d:yo,a:el,k:'p',t};if(!porDC(JSON.stringify(p))||!vivo())porWS(p)}};
-const adios=()=>{if(!on)return;const e={d:yo,k:'x'};porDC(JSON.stringify(e));porWS(e)};
-addEventListener('pagehide',adios);document.addEventListener('visibilitychange',()=>{if(!on)return;if(document.hidden)oculto=Date.now();else{mu=[];reint=0;if(Date.now()-oculto>4000&&ws){const w=ws;ws=null;junto=false;w.close()}une();ultH=-1e9;late()}});
-return{abre(u,k,cod,h){this.cierra();U=u;K=k;T='realtime:rally-'+cod;host=!!h;yo=Math.random().toString(36).slice(2,10);el='';lleno=0;cola=[];mu=[];ofs=0;visto.clear();sec=0;on=true;reint=0;une();tm=setInterval(late,200)},
-manda(x,fijo){if(!on||!el)return;if(fijo){const e={d:yo,a:el,k:'m',n:++sec,t:x};porDC(JSON.stringify(e));porWS(e)}else if(vivo())porDC(x);else if(ya()-ultWS>115){ultWS=ya();porWS({d:yo,a:el,k:'m',t:x})}},
+const nueva=(p,g)=>{corta(p);p.gen=g;const c=p.pc=new RTCPeerConnection({iceServers:[{urls:['stun:stun.l.google.com:19302','stun:stun.cloudflare.com:3478']}]}),d=p.dc=c.createDataChannel('j',{ordered:false,maxRetransmits:0,negotiated:true,id:1});
+ d.onopen=()=>{if(d===p.dc){p.viDC=ya();p.veces=0}};d.onmessage=m=>{if(d===p.dc&&typeof m.data==='string')llega(p,m.data)};
+ c.onicecandidate=e=>{if(c===p.pc&&e.candidate)porWS({d:yo,a:p.id,k:'r',g,i:e.candidate.toJSON()})};return c};
+const sinRtc=()=>window.__sinrtc||!window.RTCPeerConnection;
+const ofrece=async p=>{p.tRtc=ya();p.veces++;try{const g=Date.now(),c=nueva(p,g);await c.setLocalDescription(await c.createOffer());if(c===p.pc)porWS({d:yo,a:p.id,k:'r',g,s:{type:'offer',sdp:c.localDescription.sdp}})}catch(e){console.warn('directo',e)}};
+const pica=async p=>{const c=p.pc;if(!c||!c.remoteDescription)return;for(const i of p.ices.splice(0))try{await c.addIceCandidate(i)}catch(e){}};
+const senal=async(p,e)=>{if(sinRtc())return;try{if(e.s&&e.s.type==='offer'&&yo>p.id){const an=p.ices.filter(i=>i.g===e.g),c=nueva(p,e.g);p.ices=an.map(i=>i.i);await c.setRemoteDescription(e.s);await c.setLocalDescription(await c.createAnswer());if(c===p.pc)porWS({d:yo,a:p.id,k:'r',g:e.g,s:{type:'answer',sdp:c.localDescription.sdp}});pica(p)}
+ else if(e.s&&e.s.type==='answer'&&yo<p.id&&p.pc&&e.g===p.gen){await p.pc.setRemoteDescription(e.s);pica(p)}
+ else if(e.i){if(p.pc&&e.g===p.gen){p.ices.push(e.i);pica(p)}else if(yo>p.id)p.ices.push({g:e.g,i:e.i})}}catch(x){console.warn('directo',x)}};
+const late=()=>{if(!on)return;despierta();const t=ya();if(ws&&ws.readyState===1&&t-lat0>15000){lat0=t;if(hb++>1){ws.close();return}ws.send(JSON.stringify({topic:'phoenix',event:'heartbeat',payload:{},ref:String(++ref)}))}
+ const w=enlaces().sort().join();if(w!==veo&&t-ultH>800){veo=w;ultH=-1e9}
+ if(junto&&t-ultH>(dentro?5000:1300)){ultH=t;porWS({d:yo,k:'h',v:2,o:soy(),ep,m:soy()?sala:undefined,w:enlaces()})}
+ for(const p of G.values()){if(!sinRtc()&&junto&&yo<p.id&&rota(p)&&t-p.viEl<9000&&t-p.tRtc>(p.veces>3?20000:7000))ofrece(p);
+  const mi=p.id===cap,prisa=mi&&p.mu.length<8;if(t-p.ultP>(prisa?220:vivo(p)?700:2000)){p.ultP=t;const e={d:yo,a:p.id,k:'p',t,w:enlaces()},x=JSON.stringify(e);if(!va(p,x)&&mi)porWS(e);if(!vivo(p))porDC(p,x)}}};
+const adios=()=>{if(!on)return;const e={d:yo,k:'x'},x=JSON.stringify(e);for(const p of G.values())porDC(p,x);porWS(e)};
+addEventListener('pagehide',adios);document.addEventListener('visibilitychange',()=>{if(!on)return;if(document.hidden)oculto=Date.now();else{despierta();for(const p of G.values())p.mu=[];reint=0;if(Date.now()-oculto>4000&&ws){const w=ws;ws=null;junto=false;w.close()}une();ultH=-1e9;late()}});
+return{abre(u,k,cod,h){this.cierra();U=u;K=k;T='realtime:rally-'+cod;yo=Math.random().toString(36).slice(2,10).padEnd(8,'0');cap=h?yo:'';ep=h?1:0;sala=h?[yo]:[];dentro=!!h;lleno=vieja=0;G.clear();cola=[];ofs=0;sec=0;veo='';ultH=ultWS=-1e9;on=true;reint=0;base=Date.now()-ya();une();tm=setInterval(late,200)},
+/* x: el mensaje. fijo: tiene que llegar. a: solo para ese */
+manda(x,fijo,a){if(!on)return;const des=a?[G.get(a)].filter(Boolean):[...G.values()],sin=[];
+ if(fijo){const e={d:yo,k:'m',n:++sec,t:x},s=JSON.stringify(e);for(const p of des)if(va(p,s))setTimeout(()=>G.has(p.id)&&va(p,s),70);else sin.push(p);if(sin.length)porWS(sin.length===1?{...e,a:sin[0].id}:e);return}
+ for(const p of des)if(!va(p,x))sin.push(p);const t=ya(),n=G.size+1;if(sin.length&&t-ultWS>Math.max(115,1000*n*n/LIM)){ultWS=t;const e={d:yo,k:'m',t:x};porWS(sin.length===1?{...e,a:sin[0].id}:e)}},
 lee(){if(!cola.length)return'';const x=cola.join('\n');cola.length=0;return x},
-reloj(){let b=null;if(!host)for(const m of mu)if(!b||m[0]<b[0])b=m;if(b)ofs=b[1];return ya()+(host?0:ofs)},
-estado(){let r=9999;for(const m of mu)r=Math.min(r,m[0]);return[+junto,+!!el,+vivo(),Math.round(r/2),Math.round(Math.min(ya()-viEl,99999)),lleno,mu.length].join('|')},
-cierra(){if(!on)return;adios();on=false;clearInterval(tm);const w=ws,p=pc;ws=pc=dc=null;junto=false;el='';setTimeout(()=>{w&&w.close();p&&p.close()},250)}}})();
+reloj(){return hora()},
+echa(id){if(on)quita(id)},__tapa(x){tapa=x},
+/* unido | yo | quien manda | sala llena | alguien con un juego viejo | medidas del reloj | id:ms:como, de cada uno (2 directo, 1 por otro, 0 por el servidor), en el orden de la sala */
+estado(){const p=G.get(cap);return[+junto,yo,dentro?cap:'',lleno,vieja,soy()?9:p?p.mu.length:0,sala.filter(i=>G.has(i)).map(i=>{const q=G.get(i);return i+':'+Math.round(q.lat)+':'+(vivo(q)?2:puente(q)?1:0)}).join()].join('|')},
+cierra(){if(!on)return;adios();on=false;clearInterval(tm);const w=ws,l=[...G.values()];ws=null;junto=false;setTimeout(()=>{w&&w.close();l.forEach(corta)},250);G.clear()}}})();
 </script>
 <script>
 /* Si el movil ha guardado una version antigua de esta pagina, se cambia sola por la nueva. */
-const VER='0.33.1-60588660';fetch(location.pathname+'?ahora='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const n=(t.match(/const VER='([^']+)'/)||[])[1];if(n&&n!==VER&&!window.__listo&&!location.search.includes(encodeURIComponent(n)))location.replace(location.pathname+'?v='+encodeURIComponent(n)+location.hash)}).catch(()=>{});
+const VER='0.34.0-60611220';fetch(location.pathname+'?ahora='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const n=(t.match(/const VER='([^']+)'/)||[])[1];if(n&&n!==VER&&!window.__listo&&!location.search.includes(encodeURIComponent(n)))location.replace(location.pathname+'?v='+encodeURIComponent(n)+location.hash)}).catch(()=>{});
 /* Modelo del aparato, para distinguir en el registro a quien no tiene nombre. Android lo dice; el iPhone no, y se deduce de su pantalla. */
 {let m=(navigator.userAgent.match(/Android[^;)]*; ([^;)]+)/)||[])[1]||'';m=/^(K|Mobile|wv)$|^rv:/.test(m)?'':m.replace(/ Build.*/,'');try{navigator.userAgentData.getHighEntropyValues(['model']).then(h=>{m=h.model||m}).catch(()=>{})}catch(e){}
 window.__modelo=i=>{if(!i)return m.replace(/[|]/g,'').trim();const a=Math.min(screen.width,screen.height)+'x'+Math.max(screen.width,screen.height);return'iPhone '+({'320x568':'SE 1','375x667':'SE/8','414x736':'8 Plus','375x812':'X/11 Pro/mini','414x896':'11/XR','390x844':'12/13/14','428x926':'12-14 Max','393x852':'14 Pro/15/16','430x932':'15/16 Plus','402x874':'16 Pro/17','440x956':'16/17 Pro Max','420x912':'Air'}[a]||a)}}
@@ -111,22 +152,22 @@ window.__modelo=i=>{if(!i)return m.replace(/[|]/g,'').trim();const a=Math.min(sc
 window.__caja=(async()=>{if(!navigator.serviceWorker||!/Android/.test(navigator.userAgent))return;const w=navigator.serviceWorker;await Promise.race([(async()=>{await w.register('sw.js');await w.ready;if(!w.controller)await new Promise(f=>w.addEventListener('controllerchange',f,{once:true}))})(),new Promise(f=>setTimeout(f,4000))])})().catch(()=>{});
 /* Android puede quitarle la tarjeta grafica al juego mientras esta en segundo plano: al volver se quedaria en negro, asi que se abre de nuevo. */
 {let roto=false;const otra=()=>{if(roto&&!document.hidden)location.reload()};document.getElementById('canvas').addEventListener('webglcontextlost',()=>{roto=true;setTimeout(otra,300)});document.addEventListener('visibilitychange',otra)}
-</script><script src="banda.js?v=0.33.1-60588660" defer></script><script src="motor.js?v=0.33.1-60588660" defer></script><script>addEventListener('DOMContentLoaded',async()=>{
+</script><script src="banda.js?v=0.34.0-60611220" defer></script><script src="motor.js?v=0.34.0-60611220" defer></script><script>addEventListener('DOMContentLoaded',async()=>{
 await window.__caja;if(!document.hidden)await new Promise(f=>{requestAnimationFrame(()=>requestAnimationFrame(f));setTimeout(f,500)}); /* primero se pinta la portada, luego se arranca */
-const f0=window.fetch.bind(window),barra=document.querySelector('#b i'),est=document.getElementById('e'),GZ=10084297,PCK=38263990,pc=document.getElementById('pc'),MB=x=>Math.round(x/1048576);let a=0,b=0,va=0,arr=0;
+const f0=window.fetch.bind(window),barra=document.querySelector('#b i'),est=document.getElementById('e'),GZ=10084297,PCK=38285618,pc=document.getElementById('pc'),MB=x=>Math.round(x/1048576);let a=0,b=0,va=0,arr=0;
 const pon=x=>{va=Math.max(va,Math.min(100,x));barra.style.clipPath='inset(0 '+(100-va)+'% 0 0)';pc.textContent=Math.floor(va)+' %'};
 /* La descarga llena hasta el 85 %; el resto es el arranque, que no informa de su avance y se estima por tiempo. */
 const pinta=()=>{const q=Math.min(1,(a+b)/(GZ+PCK));pon(q*85);if(q<1)est.textContent='Descargando el juego: '+MB(a+b)+' de '+MB(GZ+PCK)+' MB';else if(!arr){arr=performance.now();est.textContent='Arrancando el motor';const t=setInterval(()=>{if(window.__listo)clearInterval(t);else pon(85+14*(1-Math.exp(-(performance.now()-arr)/2500)))},120)}};
 const cuenta=(r,fn)=>r.body.pipeThrough(new TransformStream({transform(c,k){fn(c.byteLength);k.enqueue(c)}}));
 window.fetch=async(u,o)=>{const n=String(u.url||u);
- if(n.endsWith('motor.wasm')){const r=await f0('motor.bin?v=0.33.1-60588660',o);if(!r.ok)return r;return new Response(cuenta(r,x=>{a+=x;pinta()}).pipeThrough(new DecompressionStream('gzip')),{headers:{'Content-Type':'application/wasm'}})}
- if(n.includes('juego.pck')){const r=await f0('juego.bin?v=0.33.1-60588660',o);if(!r.ok)return r;return new Response(cuenta(r,x=>{b+=x;pinta()}).pipeThrough(new DecompressionStream('gzip')),{headers:{'Content-Type':'application/octet-stream'}})}
+ if(n.endsWith('motor.wasm')){const r=await f0('motor.bin?v=0.34.0-60611220',o);if(!r.ok)return r;return new Response(cuenta(r,x=>{a+=x;pinta()}).pipeThrough(new DecompressionStream('gzip')),{headers:{'Content-Type':'application/wasm'}})}
+ if(n.includes('juego.pck')){const r=await f0('juego.bin?v=0.34.0-60611220',o);if(!r.ok)return r;return new Response(cuenta(r,x=>{b+=x;pinta()}).pipeThrough(new DecompressionStream('gzip')),{headers:{'Content-Type':'application/octet-stream'}})}
  return f0(u,o)};
 const mal=e=>{const c=document.getElementById('c');c.style.display='block';c.style.opacity=1;est.textContent='No se ha podido arrancar: '+(e&&e.message||e)};
-if(!window.DecompressionStream)mal('hace falta un navegador más reciente');else try{const E=new Engine({args:[],canvasResizePolicy:2,executable:'motor',mainPack:'juego.pck?v=0.33.1-60588660',experimentalVK:false,focusCanvas:true,gdextensionLibs:[],serviceWorker:'',ensureCrossOriginIsolationHeaders:false,fileSizes:{'juego.pck':PCK,'motor.wasm':39514754}});
+if(!window.DecompressionStream)mal('hace falta un navegador más reciente');else try{const E=new Engine({args:[],canvasResizePolicy:2,executable:'motor',mainPack:'juego.pck?v=0.34.0-60611220',experimentalVK:false,focusCanvas:true,gdextensionLibs:[],serviceWorker:'',ensureCrossOriginIsolationHeaders:false,fileSizes:{'juego.pck':PCK,'motor.wasm':39514754}});
 window.__b={};window.__baja=id=>{ /* Un circuito, un coche especial o las lonas: lo baja y lo descomprime el navegador, lo sirva como lo sirva el servidor, y lo deja en el disco del motor. */
  const s=__b[id]={n:0,t:0,f:0,e:''},ab=new AbortController();let v=Date.now();const vig=setInterval(()=>{if(Date.now()-v>20000)ab.abort()},1000);
- f0(id+'.bin?v=0.33.1-60588660',{signal:ab.signal}).then(async r=>{if(!r.ok)throw Error('respuesta '+r.status);s.t=+r.headers.get('Content-Length')||0;
+ f0(id+'.bin?v=0.34.0-60611220',{signal:ab.signal}).then(async r=>{if(!r.ok)throw Error('respuesta '+r.status);s.t=+r.headers.get('Content-Length')||0;
   const q=await new Response(cuenta(r,x=>{s.n+=x;v=Date.now()}).pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();if(!q.byteLength)throw Error('vacio');E.copyToFS('/tmp/'+id+'.pck',q);s.f=1}).catch(e=>{s.e=String(e&&e.message||e);s.f=2;console.warn('paquete',id,s.e)}).finally(()=>clearInterval(vig))};
 E.startGame({}).then(()=>{window.__listo=1;pon(100);const c=document.getElementById('c');requestAnimationFrame(()=>requestAnimationFrame(()=>{c.style.opacity=0;c.style.pointerEvents='none';setTimeout(()=>c.style.display='none',380)}))},mal)}catch(e){mal(e)}
 })</script><!--app--><script>
